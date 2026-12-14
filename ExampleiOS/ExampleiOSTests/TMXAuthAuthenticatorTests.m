@@ -40,5 +40,15 @@
     XCTAssert([task isKindOfClass:[NSURLSessionDataTask class]], "Unexpected return value type");
 }
 
+- (void)testRequestLeavesUserAgentToTheSession {
+
+    TMXAuthAuthenticator *authenticator = [[TMXAuthAuthenticator alloc] initWithSession:[[TMURLSession alloc] initWithConfiguration:[NSURLSessionConfiguration defaultSessionConfiguration] applicationCredentials:[[TMAPIApplicationCredentials alloc] initWithConsumerKey:@"hello" consumerSecret:@"tokensecret"] userCredentials:nil]];
+
+    NSURLSessionTask *task = [authenticator xAuth:@"testemail@email.com" password:@"testpass" callback:^(TMAPIUserCredentials * _Nullable creds, id <TMAPIError> apiError, NSError * networkingError) {
+
+    }];
+
+    XCTAssertNil([task.originalRequest valueForHTTPHeaderField:@"User-Agent"], "The request should use the session's User-Agent, not set its own");
+}
 
 @end

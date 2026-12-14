@@ -10,7 +10,6 @@
 
 #import "TMOAuth.h"
 #import "TMHTTPRequest.h"
-#import "TMSDKUserAgent.h"
 #import "TMURLSession.h"
 #import "TMQueryEncodedRequestBody.h"
 #import "TMAPIUserCredentials.h"
@@ -73,7 +72,7 @@ typedef void (^TMCompletionHandler)(NSData *, NSURLResponse *, NSError *);
 
     TMHTTPRequest *HTTPRequest = [[TMHTTPRequest alloc] initWithURLString:@"https://www.tumblr.com/oauth/access_token"
                                                                    method:TMHTTPRequestMethodPOST
-                                                        additionalHeaders:@{@"User-Agent": [TMSDKUserAgent userAgentHeaderString]}
+                                                        additionalHeaders:nil
                                                               requestBody:[[TMQueryEncodedRequestBody alloc] initWithQueryDictionary:requestParameters]
                                                                  isSigned:YES
                                                                  isUpload:NO];
