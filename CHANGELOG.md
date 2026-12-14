@@ -1,8 +1,9 @@
 # TMTumblrSDK changelog
 
-## 6.1.6
+## 7.0.0
 
 * The xAuth access token request no longer overrides the User-Agent header, so it sends the one the host app sets on the session
+* Removes `TMSDKUserAgent` and `UnknownVersionString`, which nothing uses any more
 
 ## 6.1.4
 
