@@ -63,7 +63,6 @@
 		B9D27E5E1D0F938A00A2E95E /* TMHTTPRequestTests.m in Sources */ = {isa = PBXBuildFile; fileRef = B9D27E5D1D0F938A00A2E95E /* TMHTTPRequestTests.m */; };
 		B9E6BCCF1D0B3A720049C88E /* TMAPIApplicationCredentialsTests.m in Sources */ = {isa = PBXBuildFile; fileRef = B9E6BCCE1D0B3A720049C88E /* TMAPIApplicationCredentialsTests.m */; };
 		B9E6BCD11D0B3C840049C88E /* TMAPIUserCredentialsTests.m in Sources */ = {isa = PBXBuildFile; fileRef = B9E6BCD01D0B3C840049C88E /* TMAPIUserCredentialsTests.m */; };
-		B9E6BCD31D0B402F0049C88E /* TMSDKUserAgentTests.m in Sources */ = {isa = PBXBuildFile; fileRef = B9E6BCD21D0B402F0049C88E /* TMSDKUserAgentTests.m */; };
 		B9E6BCD51D0B422F0049C88E /* NSURL+TumblrTests.m in Sources */ = {isa = PBXBuildFile; fileRef = B9E6BCD41D0B422F0049C88E /* NSURL+TumblrTests.m */; };
 		B9E6BCD71D0B449E0049C88E /* NSMutableURLRequest+TMTumblrSDKAdditionsTests.m in Sources */ = {isa = PBXBuildFile; fileRef = B9E6BCD61D0B449E0049C88E /* NSMutableURLRequest+TMTumblrSDKAdditionsTests.m */; };
 		B9E6BCD91D0B46970049C88E /* TMRequestBodiesTests.m in Sources */ = {isa = PBXBuildFile; fileRef = B9E6BCD81D0B46970049C88E /* TMRequestBodiesTests.m */; };
@@ -150,7 +149,6 @@
 		B9D27E5D1D0F938A00A2E95E /* TMHTTPRequestTests.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TMHTTPRequestTests.m; sourceTree = "<group>"; };
 		B9E6BCCE1D0B3A720049C88E /* TMAPIApplicationCredentialsTests.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TMAPIApplicationCredentialsTests.m; sourceTree = "<group>"; };
 		B9E6BCD01D0B3C840049C88E /* TMAPIUserCredentialsTests.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TMAPIUserCredentialsTests.m; sourceTree = "<group>"; };
-		B9E6BCD21D0B402F0049C88E /* TMSDKUserAgentTests.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TMSDKUserAgentTests.m; sourceTree = "<group>"; };
 		B9E6BCD41D0B422F0049C88E /* NSURL+TumblrTests.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSURL+TumblrTests.m"; sourceTree = "<group>"; };
 		B9E6BCD61D0B449E0049C88E /* NSMutableURLRequest+TMTumblrSDKAdditionsTests.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSMutableURLRequest+TMTumblrSDKAdditionsTests.m"; sourceTree = "<group>"; };
 		B9E6BCD81D0B46970049C88E /* TMRequestBodiesTests.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TMRequestBodiesTests.m; sourceTree = "<group>"; };
@@ -261,7 +259,6 @@
 				B9E6BCCE1D0B3A720049C88E /* TMAPIApplicationCredentialsTests.m */,
 				B99900DE1D0F893700558ADA /* TMURLSessionTaskObserverTests.m */,
 				B9E6BCD01D0B3C840049C88E /* TMAPIUserCredentialsTests.m */,
-				B9E6BCD21D0B402F0049C88E /* TMSDKUserAgentTests.m */,
 				B9E6BCD61D0B449E0049C88E /* NSMutableURLRequest+TMTumblrSDKAdditionsTests.m */,
 				B9E6BCD81D0B46970049C88E /* TMRequestBodiesTests.m */,
 				B98885801D0C9420008B9B07 /* TMAPIRequestTests.m */,
@@ -552,7 +549,6 @@
 				2DBBAF3F1E9EC5E40029437A /* TMOAuthAuthenticatorTests.m in Sources */,
 				4EF02C761FE9BC8600DECADB /* TMNetworkSpeedTrackerTests.m in Sources */,
 				B9BA14391D10DB5E00D90A89 /* TMURLEncodingTests.m in Sources */,
-				B9E6BCD31D0B402F0049C88E /* TMSDKUserAgentTests.m in Sources */,
 				26B085BB2BB4A8B9004635FE /* TMRequestBodyTests.swift in Sources */,
 				26B085A12BB4A851004635FE /* TMURLSessionTests.swift in Sources */,
 				B9415D701D13763000F80E01 /* TMAllSystemTests.m in Sources */,
